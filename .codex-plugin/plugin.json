@@ -1,0 +1,44 @@
+{
+  "name": "easy-query",
+  "version": "1.5.0",
+  "description": "EasyQuery ORM 技能：为 Java、Kotlin（KSP）与 Spring Boot 提供实体映射、代理 DSL 查询、分页、写入、事务、关系查询、拦截器、类型映射与测试参考。",
+  "author": {
+    "name": "wcpe",
+    "url": "https://github.com/wcpe"
+  },
+  "homepage": "https://github.com/wcpe/easy-query-skill",
+  "repository": "https://github.com/wcpe/easy-query-skill",
+  "license": "MIT",
+  "keywords": [
+    "easy-query",
+    "orm",
+    "java",
+    "kotlin",
+    "spring-boot",
+    "ksp",
+    "sql",
+    "persistence"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "EasyQuery ORM",
+    "shortDescription": "EasyQuery ORM 的 Java/Kotlin/Spring Boot 开发与审查技能",
+    "longDescription": "覆盖实体与代理生成、代理 DSL 查询、写入、事务、关系查询、分页、拦截器、类型映射、缓存、分库分表、代码优先 DDL 与单元测试，强调可编译、可验证的 EasyQuery 写法。",
+    "developerName": "wcpe",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/wcpe/easy-query-skill",
+    "defaultPrompt": [
+      "使用 EasyQuery 技能为这个 Java/Kotlin 项目实现实体查询与分页。",
+      "按 EasyQuery 规范审查这段实体映射和代理 DSL。",
+      "为这个 EasyQuery 持久化代码补 H2 行为测试。"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

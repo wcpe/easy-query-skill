@@ -61,6 +61,19 @@ copy-ready code. Do not load all references at once.
 | **Advanced**: sharding, multi-datasource, code-first DDL, aggregate/groupBy, custom PK, data tracking, CTE, JDBC listener, behavior flags (smart-predicate), SQL functions | `references/advanced.md` |
 | Look up an exact **symbol / method / package** | `references/api-index.md` |
 
+## MCP companion — read-only
+
+When the host exposes the `easy-query` MCP server, use these tools instead of guessing from memory:
+
+| Tool | Use |
+|------|-----|
+| `easy_query_search` | Search `SKILL.md` and `references/*.md` for an API, topic, or symbol |
+| `easy_query_read` | Read `SKILL.md` or one allowed reference in full |
+| `easy_query_check_code` | Check a filename + code snippet for other ORMs, concatenated SQL, unsafe physical deletes, KAPT, missing proxy, and in-memory paging |
+| `easy_query_info` | Read the skill baseline and the available reference list |
+
+These tools are read-only. They do not edit files, install dependencies, or run the user's build.
+
 ## Evidence policy
 
 Order of truth: **the user's current project (their pom/build.gradle, entities, version, errors) → the

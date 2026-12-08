@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easy-query": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/easy-query-mcp.mjs"]
+    }
+  }
+}

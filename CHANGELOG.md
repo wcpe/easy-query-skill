@@ -5,6 +5,50 @@
 格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.5.0] - 2026-12-08
+
+把仓库补齐为完整插件，替代 `AllinSkillRepository` 中重复的 `easy-query-orm` 包装插件。
+
+### Added（新增）
+
+- 新增根 `plugin.json`，与其他三端清单的 name、version、repository、license 保持一致。
+
+### Changed（变更）
+
+- `AllinSkillRepository` 不再内置 `easy-query-orm`，改为引用本仓库。
+- 技能、Hook、MCP 与命令仍以本仓库为唯一来源。
+- Hook 仅在 EasyQuery 项目/文件上下文触发；三端 matcher 统一覆盖
+  `apply_patch/Edit/Write/MultiEdit/edit/write/str_replace_editor/replace`，异常 fail-open。
+- 物理删除检查改为按语句链判断 `where`，并收紧拼接 SQL、其他 ORM 与 KAPT 的误报/漏报。
+- MCP server 版本改为读取根 `plugin.json`；SKILL 补充四个只读 MCP 工具的路由说明。
+- 测试改为 `node:test` 可发现文件，覆盖四端清单、MCP 配置、Hook 阻断/放行与 MCP 协议方法。
+
+## [1.4.0] - 2026-12-08
+
+补齐 EasyQuery 插件的 Hook 与 MCP。
+
+### Added（新增）
+
+- 新增 `.codex-mcp.json`、`.mcp.json` 与只读 MCP server：`easy_query_search`、`easy_query_read`、`easy_query_check_code`、`easy_query_info`。
+- 新增 Claude/Codex/Devin 三端 Hook：EasyQuery 项目启动提醒、编辑前静态规范检查、编辑后交付提醒。
+- 新增共享规则模块 `lib/easy-query-rules.mjs`，检测其他 ORM 混用、字符串拼接 SQL、无 where 物理删除、KAPT、实体代理缺失与内存分页。
+
+## [1.3.0] - 2026-12-08
+
+将仓库升级为可同时被 Codex、Claude Code 与 Devin 安装的插件。
+
+### Added（新增）
+
+- 新增 `.codex-plugin/plugin.json`、`.claude-plugin/plugin.json` 与 `.devin-plugin/plugin.json` 三端插件清单。
+- 新增 Claude Code 斜杠命令 `commands/easy-query.md`。
+- 新增 `tests/plugin-manifests.test.mjs`，校验三端清单名称、版本、仓库地址、技能目录与命令路径。
+- 新增 MIT `LICENSE`。
+
+### Changed（变更）
+
+- 将 `SKILL.md`、`references/` 与 `evals/` 重排到 `skills/easy-query/`，符合 Codex、Claude Code 与 Devin 的插件技能目录约定。
+- `README.md` 补充三端安装方式、插件入口与目录结构。
+
 ## [1.2.0] - 2026-06-07
 
 继续按"官方文档梳理 + 源码查证"补齐剩余高级功能。

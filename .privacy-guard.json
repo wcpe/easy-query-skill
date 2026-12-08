@@ -1,0 +1,21 @@
+{
+  "allow": [
+    {
+      "path": [
+        "skills/easy-query/references/advanced.md",
+        "easy-query/references/advanced.md",
+        "references/advanced.md"
+      ],
+      "rule": "cn-mobile",
+      "reason": "文档中的示例手机号，不是真实 PII"
+    },
+    {
+      "path": [
+        "skills/easy-query/references/write.md",
+        "references/write.md"
+      ],
+      "rule": "internal-hostname",
+      "reason": "Java 包名中的 internal 段被误判为内网主机名"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "easy-query",
+  "version": "1.5.0",
+  "description": "EasyQuery ORM 技能：为 Java、Kotlin（KSP）与 Spring Boot 提供实体映射、代理 DSL 查询、分页、写入、事务、关系查询、拦截器、类型映射与测试参考。",
+  "author": {
+    "name": "wcpe",
+    "url": "https://github.com/wcpe"
+  },
+  "homepage": "https://github.com/wcpe/easy-query-skill",
+  "repository": "https://github.com/wcpe/easy-query-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "easy-query": {
+      "command": "node",
+      "args": ["./mcp/easy-query-mcp.mjs"],
+      "cwd": "."
+    }
+  }
+}
