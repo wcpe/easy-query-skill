@@ -10,9 +10,9 @@ const SKILL_ROOT = resolve(PLUGIN_ROOT, 'skills', 'easy-query')
 
 function pluginVersion() {
   try {
-    return JSON.parse(readFileSync(join(PLUGIN_ROOT, 'plugin.json'), 'utf8')).version || '1.5.0'
+    return JSON.parse(readFileSync(join(PLUGIN_ROOT, 'plugin.json'), 'utf8')).version || '1.6.0'
   } catch {
-    return '1.5.0'
+    return '1.6.0'
   }
 }
 

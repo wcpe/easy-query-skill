@@ -13,7 +13,7 @@ test('four manifests agree on name, version, repository, and license', () => {
   const manifests = EXPORTED.map((file) => [file, readJson(...file.split('/'))])
   for (const [file, manifest] of manifests) {
     assert.equal(manifest.name, 'easy-query', `${file}: name`)
-    assert.equal(manifest.version, '1.5.0', `${file}: version`)
+    assert.equal(manifest.version, '1.6.0', `${file}: version`)
     assert.equal(manifest.repository, 'https://github.com/wcpe/easy-query-skill', `${file}: repository`)
     assert.equal(manifest.license, 'MIT', `${file}: license`)
   }

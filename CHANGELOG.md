@@ -5,6 +5,15 @@
 格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.6.0] - 2026-12-09
+
+将 EasyQuery 插件打包升级到下一版，保持四端清单、Hook、MCP 与测试版本一致。
+
+### Changed（变更）
+
+- 根、Codex、Claude、Devin 清单统一升级到 `1.6.0`。
+- MCP server 的版本回退值与清单版本保持同步。
+
 ## [1.5.0] - 2026-12-08
 
 把仓库补齐为完整插件，替代 `AllinSkillRepository` 中重复的 `easy-query-orm` 包装插件。
